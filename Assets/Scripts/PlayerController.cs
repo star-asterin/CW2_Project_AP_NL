@@ -6,7 +6,6 @@ public class PlayerController : MonoBehaviour
     [Header("Movement Settings")]
     [SerializeField] private float moveSpeed = 6f;
     [SerializeField] private float rotationSpeed = 12f;
-    [SerializeField] private float gravity = -20f;
 
     [Header("References")]
     [SerializeField] private Transform cameraTransform;
